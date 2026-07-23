@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f5f0e8;
+  --paper-elevated: #fbf8f3;
+  --paper-deep: #e8e0d4;
+  --ink: #1c1916;
+  --ink-soft: #3f3a34;
+  --muted: #6b645b;
+  --border: #d4cbbe;
+  --border-strong: #b8ad9d;
+  --accent: #3a5674;
+  --accent-hover: #2e4560;
+  --accent-soft: #d9e3ee;
+  --accent-wash: #eef3f8;
+  --umber: #8a6b4a;
+  --umber-soft: #efe4d6;
+  --success-ink: #2f4a3a;
+  --focus: #3a5674;
+  --shadow-soft: 0 18px 50px rgba(28, 25, 22, 0.08);
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-elevated: var(--paper-elevated);
+  --color-paper-deep: var(--paper-deep);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-wash: var(--accent-wash);
+  --color-umber: var(--umber);
+  --color-umber-soft: var(--umber-soft);
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background:
+    radial-gradient(ellipse 120% 80% at 10% -10%, rgba(58, 86, 116, 0.06), transparent 50%),
+    radial-gradient(ellipse 90% 60% at 100% 0%, rgba(138, 107, 74, 0.07), transparent 45%),
+    linear-gradient(180deg, var(--paper-elevated) 0%, var(--paper) 40%, var(--paper-deep) 100%);
+  background-attachment: fixed;
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  line-height: 1.65;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.font-serif {
+  font-family: var(--font-serif), Georgia, "Times New Roman", serif;
+}
+
+.prose-portfolio p {
+  color: var(--ink-soft);
+  max-width: 65ch;
+}
+
+.prose-portfolio p + p {
+  margin-top: 1rem;
+}
+
+.texture-grid {
+  background-image:
+    linear-gradient(rgba(28, 25, 22, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(28, 25, 22, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.atelier-placeholder {
+  background:
+    linear-gradient(145deg, #f3ebe0 0%, #e5d8c6 45%, #d5c4ae 100%),
+    repeating-linear-gradient(
+      -12deg,
+      transparent,
+      transparent 10px,
+      rgba(138, 107, 74, 0.04) 10px,
+      rgba(138, 107, 74, 0.04) 11px
+    );
+}
