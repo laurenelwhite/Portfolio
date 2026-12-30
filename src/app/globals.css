@@ -20,7 +20,7 @@
   --marigold: #F3BE42;
   --midnight: #192D4A;
   --plum: #45213F;
-  --shadow-soft: 0 18px 50px rgba(28, 25, 22, 0.08);
+  --shadow-soft: 0 12px 34px rgba(36, 27, 43, 0.065);
 }
 
 @theme inline {
@@ -100,8 +100,8 @@ body {
 
 .texture-grid {
   background-image:
-    linear-gradient(rgba(28, 25, 22, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(28, 25, 22, 0.03) 1px, transparent 1px);
+    linear-gradient(rgba(69, 33, 63, 0.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(69, 33, 63, 0.018) 1px, transparent 1px);
   background-size: 48px 48px;
 }
 
@@ -116,3 +116,8 @@ body {
       rgba(138, 107, 74, 0.04) 11px
     );
 }
+
+/* ArtPraxis-inspired editorial polish: restrained materials, clear focus and generous rhythm. */
+::selection { background: var(--marigold); color: var(--midnight); }
+a, button { -webkit-tap-highlight-color: transparent; }
+@media (hover: hover) { a { text-underline-offset: 0.22em; } }
