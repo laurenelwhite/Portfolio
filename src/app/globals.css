@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --paper: #F7F0E6;
-  --paper-elevated: #FFF9F0;
-  --paper-deep: #E9DCCF;
+  --paper: #F8F5EE;
+  --paper-elevated: #FFFCF7;
+  --paper-deep: #EEE8DD;
   --ink: #241B2B;
   --ink-soft: #433548;
   --muted: #6B5B68;
@@ -68,11 +68,7 @@ html {
 }
 
 body {
-  background:
-    radial-gradient(ellipse 120% 80% at 10% -10%, rgba(69, 33, 63, 0.08), transparent 50%),
-    radial-gradient(ellipse 90% 60% at 100% 0%, rgba(243, 190, 66, 0.12), transparent 45%),
-    linear-gradient(180deg, var(--paper-elevated) 0%, var(--paper) 40%, var(--paper-deep) 100%);
-  background-attachment: fixed;
+  background: var(--paper);
   color: var(--ink);
   font-family: var(--font-sans), system-ui, sans-serif;
   line-height: 1.65;
