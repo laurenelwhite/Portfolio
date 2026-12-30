@@ -10,8 +10,8 @@ export const SELECTED_IMPACT: ImpactItem[] = [
     product: "Spark / Express",
     points: [
       "Built lifecycle and activation programs as part of the early product-led growth organization",
-      "Improved onboarding performance by 25%",
-      "Increased desktop-to-mobile activation through QR flows by 17%",
+      "Increased onboarding activation by approximately 25%",
+      "Increased desktop-to-mobile activation through QR flows by approximately 17%",
       "Served as the primary Braze administrator",
       "Supported the Spark-to-Adobe Express rebrand and migration",
     ],
@@ -20,9 +20,9 @@ export const SELECTED_IMPACT: ImpactItem[] = [
     company: "GoodRx",
     points: [
       "Owned CRM and marketing automation for a B2B healthcare professional program",
-      "Led an 11-month Braze-to-Salesforce Marketing Cloud migration",
+      "Managed CRM migration operations across an 11-month Braze-to-Salesforce Marketing Cloud transition",
       "Improved second-time Provider Mode usage by 15%",
-      "Improved paid-trial-to-paid conversion by 10%",
+      "Tested Gold trial renewal and churn journeys, with reported lifts above 10%",
       "Managed deliverability and IP warming",
     ],
   },
@@ -31,7 +31,7 @@ export const SELECTED_IMPACT: ImpactItem[] = [
     points: [
       "Helped migrate legacy systems to Salesforce and Salesforce Marketing Cloud",
       "Supported millions of constituent records",
-      "Trained approximately 500–800 staff and volunteers",
+      "Trained approximately 500 staff and volunteers",
       "Worked across email, SMS, events, membership, fundraising, and advocacy systems",
     ],
   },
