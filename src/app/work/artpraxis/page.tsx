@@ -23,7 +23,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata = createMetadata({
   title: "ArtPraxis Case Study",
   description:
-    "Case study: ArtPraxis — an AI art instructor that turns any reference image into a personalized, step-by-step painting lesson. Currently in active development.",
+    "Case study: ArtPraxis — an evolving lesson-planning platform for art educators, using real photographs and physical art practice. In active development.",
   path: "/work/artpraxis",
 });
 
@@ -99,7 +99,7 @@ export default function ArtPraxisCaseStudyPage() {
         <section id="thesis" className="scroll-mt-36">
           <SectionHeading
             eyebrow="02 · Product thesis"
-            title="A lesson system, not a one-shot image"
+            title="A teaching system, not a one-shot image"
           />
           <p className="mt-6 max-w-2xl text-ink-soft">
             ArtPraxis combines user-uploaded references with medium-aware
@@ -109,9 +109,9 @@ export default function ArtPraxisCaseStudyPage() {
             {[
               "User-uploaded references",
               "Medium-aware instruction",
-              "A generated master target",
+              "Instructor-reviewed lesson stages",
               "Progressive painting stages",
-              "Composition locking",
+              "Reference continuity",
               "Validation and retry logic",
               "Learning guidance",
               "Progress tracking",
@@ -184,10 +184,10 @@ export default function ArtPraxisCaseStudyPage() {
         <section id="orchestration" className="scroll-mt-36">
           <SectionHeading
             eyebrow="05 · AI orchestration"
-            title="A pipeline designed for continuity and trust"
+            title="Designing for continuity and trust"
           />
           <p className="mt-6 max-w-2xl text-ink-soft">
-            Generation is orchestrated as a deliberate sequence with validation
+            The lesson workflow is designed as a deliberate sequence with review
             gates—not a single prompt to finished art.
           </p>
           <div className="mt-10">
