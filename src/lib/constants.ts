@@ -3,12 +3,12 @@ export const SITE = {
   title: "Lauren White — AI Product, Growth & Product Strategy",
   description:
     "AI product and growth leader who turns complex systems into products people understand, adopt, and return to. Founder of ArtPraxis.",
-  url: "https://laurenelwhite.github.io", // update after Vercel custom domain
+  url: "https://laurenelwhite.com"
   location: "San Francisco Bay Area",
   email: "laurenelwhite@gmail.com",
   github: "https://github.com/laurenelwhite",
-  linkedin: null as string | null, // replace with confirmed LinkedIn URL when available
-  resume: "/resume.pdf", // place resume.pdf in /public when ready
+  linkedin: "https://www.linkedin.com/in/laurenelizwhite"
+  resume: "https://docs.google.com/document/d/1vM03ZYf0kHT04jpASXWWn0n-TbJh9cMQDT2tMAkMl7M/edit",
 } as const;
 
 export const ARTPRAXIS = {
@@ -16,7 +16,7 @@ export const ARTPRAXIS = {
   url: "https://artpraxis.art",
   status: "In development",
   tagline:
-    "An AI art instructor that turns any reference image into a personalized, step-by-step painting lesson.",
+    "An evolving lesson-design platform for art educators, grounded in real photographs, physical practice, and thoughtful instruction.",
   roles: "Founder / Product Strategy / UX / AI Systems / Engineering Direction",
 } as const;
 
