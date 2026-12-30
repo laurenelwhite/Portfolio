@@ -1,80 +1,29 @@
-/**
- * CSS-based ArtPraxis product visual placeholder.
- * Replace frames with screenshots from /public/images/artpraxis/ when available:
- * - hero.png
- * - master-review.png
- * - stage-progression.png
- * - lesson-atelier.png
- */
-export function ArtPraxisVisual({
-  variant = "hero",
-}: {
-  variant?: "hero" | "flow" | "atelier";
-}) {
-  if (variant === "flow") {
-    return (
-      <div
-        className="atelier-placeholder grid gap-3 border border-border p-4 sm:grid-cols-4 sm:p-5"
-        aria-hidden
-      >
-        {["Reference", "Master", "Stages", "Lesson"].map((label, i) => (
-          <div
-            key={label}
-            className="aspect-[4/5] border border-umber/25 bg-paper-elevated/70 p-3"
-          >
-            <div className="mb-2 h-1.5 w-10 bg-accent/30" />
-            <div className="h-[70%] bg-gradient-to-b from-umber-soft to-paper-deep/80" />
-            <p className="mt-2 text-[10px] uppercase tracking-wider text-muted">
-              {String(i + 1).padStart(2, "0")} · {label}
-            </p>
-          </div>
-        ))}
-      </div>
-    );
-  }
-
+/** Editorial process illustration, not a screenshot or AI-generated art reference. */
+const stages = [
+  { number: "01", title: "Photograph", detail: "Authentic reference imagery" },
+  { number: "02", title: "Plan", detail: "Instructor-directed objectives" },
+  { number: "03", title: "Practice", detail: "Medium-aware stages and materials" },
+  { number: "04", title: "Reflect", detail: "Student work and feedback" },
+];
+export function ArtPraxisVisual({ variant = "hero" }: { variant?: "hero" | "flow" | "atelier" }) {
   if (variant === "atelier") {
-    return (
-      <div
-        className="atelier-placeholder grid aspect-[16/9] grid-cols-[1fr_1.2fr] gap-3 border border-border p-4 sm:p-6"
-        aria-hidden
-      >
-        <div className="border border-ink/10 bg-paper-elevated/60 p-3">
-          <div className="mb-3 h-2 w-16 bg-border-strong" />
-          <div className="aspect-square bg-gradient-to-br from-accent-wash via-umber-soft to-paper-deep" />
-        </div>
-        <div className="flex flex-col gap-3">
-          <div className="flex-1 border border-ink/10 bg-paper-elevated/70 p-3">
-            <div className="mb-3 flex gap-2">
-              <span className="h-2 w-12 bg-accent/40" />
-              <span className="h-2 w-12 bg-border" />
-            </div>
-            <div className="h-[75%] bg-gradient-to-t from-umber/20 to-paper" />
-          </div>
-          <div className="h-10 border border-ink/10 bg-paper-elevated/80" />
-        </div>
+    return <div className="border border-border bg-paper-elevated p-6 sm:p-9">
+      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">ArtPraxis · Instructor workspace</p>
+      <h3 className="mt-4 font-serif text-2xl text-ink">A lesson shaped by the teacher.</h3>
+      <div className="mt-8 grid gap-3 sm:grid-cols-2">
+        {["Choose a real photograph","Set medium and skill level","Review and edit each stage","Guide physical practice"].map((label,i)=><div key={label} className="border-l-2 border-marigold bg-paper px-4 py-3"><span className="text-xs text-muted">0{i+1}</span><p className="mt-1 text-sm font-medium text-ink">{label}</p></div>)}
       </div>
-    );
+      <p className="mt-6 text-xs text-muted">Conceptual workflow · Product in active development</p>
+    </div>;
   }
-
-  return (
-    <div
-      className="atelier-placeholder relative aspect-[16/10] overflow-hidden border border-border"
-      aria-hidden
-    >
-      {/* Final screenshots: /public/images/artpraxis/hero.png */}
-      <div className="absolute inset-0 opacity-60 texture-grid" />
-      <div className="absolute left-[8%] top-[14%] h-[62%] w-[28%] border border-umber/35 bg-paper-elevated/55 shadow-[var(--shadow-soft)]" />
-      <div className="absolute left-[38%] top-[20%] h-[56%] w-[24%] border border-accent/30 bg-accent-wash/60" />
-      <div className="absolute right-[8%] top-[12%] h-[66%] w-[28%] border border-ink/15 bg-gradient-to-b from-umber-soft to-paper-deep" />
-      <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between gap-3">
-        <span className="bg-paper-elevated/90 px-3 py-1.5 text-xs font-medium uppercase tracking-wider text-umber">
-          Atelier preview placeholder
-        </span>
-        <span className="bg-ink/80 px-3 py-1.5 text-xs text-paper-elevated">
-          Add screenshots in /public/images/artpraxis
-        </span>
-      </div>
+  return <div className="relative overflow-hidden border border-border bg-paper-elevated px-5 py-10 sm:px-10 sm:py-14">
+    <div className="absolute right-0 top-0 h-2 w-1/3 bg-marigold" aria-hidden />
+    <p className="text-xs font-semibold uppercase tracking-[0.22em] text-accent">ArtPraxis · Practice. Progress. Master.</p>
+    <h3 className="mt-5 max-w-2xl font-serif text-3xl leading-tight text-midnight sm:text-4xl">From a real photograph to a teachable art lesson.</h3>
+    <p className="mt-4 max-w-xl text-sm text-ink-soft sm:text-base">An instructor-led workflow connecting observation, technique, and the experience of making something by hand.</p>
+    <div className="mt-9 grid gap-3 sm:grid-cols-4">
+      {stages.map(stage=><div key={stage.number} className="min-h-36 border-t-2 border-plum bg-paper p-4"><span className="font-serif text-2xl text-accent">{stage.number}</span><h4 className="mt-4 text-base font-semibold text-midnight">{stage.title}</h4><p className="mt-1 text-xs leading-relaxed text-ink-soft">{stage.detail}</p></div>)}
     </div>
-  );
+    <p className="mt-6 text-xs text-muted">Conceptual product illustration · Not a live product screenshot</p>
+  </div>;
 }
