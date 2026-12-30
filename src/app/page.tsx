@@ -61,7 +61,7 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="Featured work"
             title="ArtPraxis"
-            description="An AI art instructor built as a full product system—from composition-locked generation to atelier experience design."
+            description="An evolving platform for art educators—combining real photographic references, customizable lesson planning, and physical art practice."
           />
           <div className="mt-10">
             <ProjectCard
@@ -111,11 +111,11 @@ export default function HomePage() {
         </FadeIn>
       </section>
 
-      <section className="border-t border-border bg-ink text-paper-elevated">
+      <section className="border-t border-border bg-midnight text-paper-elevated">
         <div className="mx-auto flex max-w-6xl flex-col gap-8 px-5 py-16 sm:flex-row sm:items-end sm:justify-between sm:px-8 sm:py-20">
           <div className="max-w-xl">
             <h2 className="font-serif text-3xl sm:text-4xl">
-              Building AI products with growth instincts.
+              Bringing clarity to ambitious ideas.
             </h2>
             <p className="mt-4 text-paper-deep/90">
               Open to AI product, growth, PMM, product operations, and consulting
