@@ -1,22 +1,25 @@
 @import "tailwindcss";
 
 :root {
-  --paper: #f5f0e8;
-  --paper-elevated: #fbf8f3;
-  --paper-deep: #e8e0d4;
-  --ink: #1c1916;
-  --ink-soft: #3f3a34;
-  --muted: #6b645b;
-  --border: #d4cbbe;
-  --border-strong: #b8ad9d;
-  --accent: #3a5674;
-  --accent-hover: #2e4560;
-  --accent-soft: #d9e3ee;
-  --accent-wash: #eef3f8;
-  --umber: #8a6b4a;
-  --umber-soft: #efe4d6;
+  --paper: #F7F0E6;
+  --paper-elevated: #FFF9F0;
+  --paper-deep: #E9DCCF;
+  --ink: #241B2B;
+  --ink-soft: #433548;
+  --muted: #6B5B68;
+  --border: #D8C5C8;
+  --border-strong: #AE939F;
+  --accent: #45213F;
+  --accent-hover: #32172F;
+  --accent-soft: #F4DDA2;
+  --accent-wash: #FCF3DC;
+  --umber: #192D4A;
+  --umber-soft: #E1E7F0;
   --success-ink: #2f4a3a;
-  --focus: #3a5674;
+  --focus: #192D4A;
+  --marigold: #F3BE42;
+  --midnight: #192D4A;
+  --plum: #45213F;
   --shadow-soft: 0 18px 50px rgba(28, 25, 22, 0.08);
 }
 
@@ -33,6 +36,9 @@
   --color-accent-hover: var(--accent-hover);
   --color-accent-soft: var(--accent-soft);
   --color-accent-wash: var(--accent-wash);
+  --color-marigold: var(--marigold);
+  --color-midnight: var(--midnight);
+  --color-plum: var(--plum);
   --color-umber: var(--umber);
   --color-umber-soft: var(--umber-soft);
   --font-sans: var(--font-sans);
@@ -63,8 +69,8 @@ html {
 
 body {
   background:
-    radial-gradient(ellipse 120% 80% at 10% -10%, rgba(58, 86, 116, 0.06), transparent 50%),
-    radial-gradient(ellipse 90% 60% at 100% 0%, rgba(138, 107, 74, 0.07), transparent 45%),
+    radial-gradient(ellipse 120% 80% at 10% -10%, rgba(69, 33, 63, 0.08), transparent 50%),
+    radial-gradient(ellipse 90% 60% at 100% 0%, rgba(243, 190, 66, 0.12), transparent 45%),
     linear-gradient(180deg, var(--paper-elevated) 0%, var(--paper) 40%, var(--paper-deep) 100%);
   background-attachment: fixed;
   color: var(--ink);
